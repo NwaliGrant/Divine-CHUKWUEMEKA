@@ -1,0 +1,315 @@
+<!-- ====== about.html — Premium UI (No Internal CSS) ====== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Divine CHUKWUEMEKA</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Main Script -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ====== PRELOADER ====== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <span class="preloader-text">D</span>
+            <span class="preloader-dot"></span>
+        </div>
+    </div>
+
+    <!-- ====== CUSTOM CURSOR ====== -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- ====== SCROLL PROGRESS ====== -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- ====== BACK TO TOP ====== -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ====== NAVIGATION ====== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">D</span>
+                <span class="logo-text">Divine</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="speaking.html">Speaking</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ====== MAIN CONTENT ====== -->
+    <main>
+
+        <!-- ====== ABOUT HERO SPLIT ====== -->
+        <section class="about-hero-split">
+            <div class="container">
+                <div class="about-hero-grid">
+                    <!-- Left -->
+                    <div class="about-hero-left">
+                        <span class="hero-tagline">About Divine</span>
+                        <h1>
+                            Researcher, Speaker &amp; <br />
+                            <span class="highlight-name">Migration Advocate</span>
+                        </h1>
+                        <p class="hero-bio">
+                            I study the movement of people — and the stories, policies, and
+                            human experiences behind it. My work bridges research, storytelling,
+                            and action.
+                        </p>
+                    </div>
+                    <!-- Right -->
+                    <div class="about-hero-right">
+                        <div class="portrait-frame">
+                            <img src="./assets/divine.jpeg" alt="Divine CHUKWUEMEKA" />
+                            <div class="portrait-badge">
+                                <i class="fas fa-microphone"></i>
+                                TEDx Speaker · Japa Queen
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== QUOTE BLOCK ====== -->
+        <section class="about-quote-block">
+            <div class="container">
+                <blockquote>
+                    <span class="quote-mark">“</span>
+                    The bitter-sweet experience of Japa — exploring both the opportunities
+                    and realities of migration.
+                    <cite>— TEDx Anchor University</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- ====== STORY + STATS ====== -->
+        <section class="about-story-grid">
+            <div class="container">
+                <div class="about-story-inner">
+                    <div class="story-text">
+                        <h2>I'm Divine CHUKWUEMEKA</h2>
+                        <p>
+                            a Migration Researcher who has busied herself with the study of the
+                            movement of people from one place to the other.
+                        </p>
+                        <p>
+                            My expertise and mastery of the subject of
+                            <span class="highlight">"Japa"</span> has also earned me the name
+                            <span class="highlight">"Japa Queen."</span>
+                        </p>
+                        <p>
+                            I am a <strong>TEDx Speaker</strong>. At TEDx Anchor University,
+                            I delivered a talk titled:
+                            <strong>The Bitter-Sweet Experience of Japa</strong> — using
+                            storytelling through two fictional characters, Mr. Callistus and
+                            Nurse Adaobi, to explore both the opportunities and realities of
+                            migration.
+                        </p>
+                        <p>
+                            I currently serve as a <strong>Graduate Research Assistant</strong>
+                            at CEPDeR, Covenant University, where our research focuses on
+                            solving Africa's pressing development challenges while reducing
+                            emigration.
+                        </p>
+                        <p>
+                            I am also the <strong>Founder of Linked on LinkedIn</strong>,
+                            helping professionals maximize opportunities through LinkedIn.
+                        </p>
+                    </div>
+
+                    <div class="story-stats">
+                        <div class="stat-card">
+                            <div class="number">160K+</div>
+                            <div class="label">Followers</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="number">500+</div>
+                            <div class="label">Connections</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="number">1</div>
+                            <div class="label">TEDx Talk</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="number">2022</div>
+                            <div class="label">Research Published</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== RESEARCH SPOTLIGHT ====== -->
+        <section class="research-spotlight">
+            <div class="container">
+                <div class="spotlight-card">
+                    <div class="spotlight-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="spotlight-content">
+                        <h3>Migration Trends to Canada among Young Nigerian Professionals (2008–2022)</h3>
+                        <p>
+                            This research studies migration patterns and trends among young
+                            Nigerian professionals and recommends sustainable solutions to
+                            reduce brain drain affecting the country.
+                        </p>
+                        <div class="meta-tags">
+                            <span>Migration Research</span>
+                            <span>Policy Analysis</span>
+                            <span>Brain Drain</span>
+                            <span>Nigeria → Canada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== ROLE TIMELINE ====== -->
+        <section class="role-timeline">
+            <div class="container">
+                <h2 style="margin-bottom: 40px;">Roles &amp; Impact</h2>
+                <div class="role-item">
+                    <div class="role-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="role-content">
+                        <h4>Graduate Research Assistant</h4>
+                        <span class="role-org">CEPDeR, Covenant University</span>
+                        <p>Conducting research on Africa's development challenges, migration patterns, and sustainable solutions.</p>
+                    </div>
+                </div>
+                <div class="role-item">
+                    <div class="role-icon"><i class="fas fa-microphone"></i></div>
+                    <div class="role-content">
+                        <h4>TEDx Speaker</h4>
+                        <span class="role-org">TEDx Anchor University</span>
+                        <p>Delivered "The Bitter-Sweet Experience of Japa" — exploring migration through storytelling.</p>
+                    </div>
+                </div>
+                <div class="role-item">
+                    <div class="role-icon"><i class="fas fa-bullhorn"></i></div>
+                    <div class="role-content">
+                        <h4>Founder</h4>
+                        <span class="role-org">Linked on LinkedIn</span>
+                        <p>Helping professionals maximize opportunities through LinkedIn — personal branding, networking, and career positioning.</p>
+                    </div>
+                </div>
+                <div class="role-item">
+                    <div class="role-icon"><i class="fas fa-globe-africa"></i></div>
+                    <div class="role-content">
+                        <h4>Migration Researcher</h4>
+                        <span class="role-org">Independent Research</span>
+                        <p>Authored "Migration Trends to Canada among Young Nigerian Professionals (2008–2022)" — analyzing patterns and proposing solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== CTA ====== -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-card">
+                    <div class="cta-content">
+                        <h2>Let's work together</h2>
+                        <p>Book Divine for speaking engagements, research collaborations, or workshops.</p>
+                        <a href="contact.html" class="btn btn-primary btn-large">
+                            <span>Get in touch</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="cta-glow"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-mark">D</span>
+                        <span class="logo-text">Divine</span>
+                    </a>
+                    <p class="footer-tagline">Migration Researcher · TEDx Speaker · Japa Queen</p>
+                    <div class="footer-social">
+                        <a href="https://linkedin.com/in/divinechukwuemeka" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                        <a href="mailto:chukwuemekadivine152@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="speaking.html">Speaking</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> chukwuemekadivine152@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Nigeria</li>
+                        <li><i class="fas fa-calendar-check"></i> Available globally</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Divine CHUKWUEMEKA. All rights reserved.</span>
+                <span>
+                    MADE WITH LOVE
+                    <span class="animated-heart">❤️</span>
+                    BY
+                    <a href="https://nwaligrant.vercel.app" target="_blank" rel="noopener noreferrer" class="footer-credit-link">
+                        NWALI GRANT
+                    </a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
